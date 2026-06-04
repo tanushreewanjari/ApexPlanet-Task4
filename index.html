@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TechMart Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+
+<nav>
+
+<div class="logo">
+🛒 TechMart
+</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#products">Products</a></li>
+<li><a href="#favorites">Favorites</a></li>
+</ul>
+
+<div class="cart">
+
+<i class="fa-solid fa-cart-shopping"></i>
+
+<span id="cartCount">0</span>
+
+</div>
+
+</nav>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+<h1>
+Discover Premium Products with a Modern Shopping Experience
+</h1>
+
+<p>
+Explore electronics, books, fashion and more with smart filtering, sorting and cart management.
+</p>
+
+<a href="#products">
+
+<button>
+Shop Now
+</button>
+
+</a>
+
+</section>
+
+<!-- Controls -->
+
+<section class="controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search Products...">
+
+<select id="categoryFilter">
+
+<option value="all">
+All Categories
+</option>
+
+<option value="Electronics">
+Electronics
+</option>
+
+<option value="Books">
+Books
+</option>
+
+<option value="Fashion">
+Fashion
+</option>
+
+</select>
+
+<select id="sortPrice">
+
+<option value="default">
+Sort By Price
+</option>
+
+<option value="low">
+Low To High
+</option>
+
+<option value="high">
+High To Low
+</option>
+
+</select>
+
+</section>
+
+<p id="message"></p>
+
+<!-- Products -->
+
+<section id="products">
+
+<h2>
+Featured Products
+</h2>
+
+<p id="productCount">
+Showing 6 Products
+</p>
+
+<div id="productContainer">
+
+</div>
+
+</section>
+
+<!-- Favorites -->
+
+<section
+class="favorites"
+id="favorites">
+
+<h2>
+❤️ Favorite Products
+</h2>
+
+<button id="clearBtn">
+
+🗑 Clear Favorites
+
+</button>
+
+<ul id="favoriteList">
+
+</ul>
+
+</section>
+
+<!-- Toast Notification -->
+
+<div id="toast"></div>
+
+<!-- Footer -->
+
+<footer>
+
+<h3>
+🛒 TechMart Store
+</h3>
+
+<p>
+Task-4 Submission | ApexPlanet Web Development Internship
+</p>
+
+<p>
+Built by Tanushree Wanjari
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
